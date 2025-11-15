@@ -1,13 +1,14 @@
 python-dotenv==1.0.1 # For reading environment variables stored in .env file
-langchain==0.2.2
-langchain-community==0.2.3
-langchain-openai==0.1.8 # For embeddings
-unstructured==0.14.4 # Document loading
+langchain>=0.3.0 # Updated for compatibility
+langchain-community>=0.3.0 # Updated for compatibility
+langchain-ollama>=1.0.0 # For Ollama embeddings and LLM
+# langchain-openai>=0.1.25 # For OpenAI embeddings (not needed when using Ollama)
+unstructured==0.18.18 # Document loading
 # onnxruntime==1.17.1 # chromadb dependency: on Mac use `conda install onnxruntime -c conda-forge`
 # For Windows users, install Microsoft Visual C++ Build Tools first
 # install onnxruntime before installing `chromadb`
-chromadb==0.5.0 # Vector storage
-openai==1.31.1 # For embeddings
-tiktoken==0.7.0  # For embeddings 
+chromadb>=0.5.20 # Vector storage - updated for NumPy 2.x compatibility
+# openai>=1.109.1 # For OpenAI embeddings (not needed when using Ollama)
+# tiktoken>=0.7.0  # For OpenAI embeddings (not needed when using Ollama) 
 
 # install markdown depenendies with: `pip install "unstructured[md]"` after install the requirements file. Leave this line commented out. 
